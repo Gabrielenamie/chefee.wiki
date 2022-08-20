@@ -1,5 +1,3 @@
-# 🥞 • Chefee
-
 ## 🚧 • Área
 
 - 🍲 Alimentação
