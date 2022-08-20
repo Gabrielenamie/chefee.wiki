@@ -1,10 +1,12 @@
 ## 🛠️ • Programming Languages
 
-<img width="36px" height="36px" src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png"/>
-<img width="36px" height="36px" src="https://miro.medium.com/max/800/1*KLrw9Oy3qxuBGqrVKXGL_A.png"/>
+<code>![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)</code>
+<code>![Swift](https://img.shields.io/badge/swift-F05138?style=for-the-badge&logo=Swift&logoColor=white)</code>
 
 ## 🌐 • BackEnd
-<img width="36px" height="36px" src="https://icon-library.com/images/node-js-icon/node-js-icon-8.jpg"/>
+<code>![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)</code>
+<code>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=PostgreSQL&logoColor=white)</code>
+<code>![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=Fastify&logoColor=white)</code>
 
 ## 📱 • FrontEnd (Mobile)
-<img width="36px" height="36px" src="https://miro.medium.com/max/800/1*KLrw9Oy3qxuBGqrVKXGL_A.png"/>
+<code>![Swift](https://img.shields.io/badge/swift-F05138?style=for-the-badge&logo=Swift&logoColor=white)</code>
