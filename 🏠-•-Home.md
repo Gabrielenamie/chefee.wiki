@@ -1,4 +1,3 @@
-<h1 align="center">🏠 Home</h1>
 <h3 align="center">🥞 Plataforma de receitas - Chefee</h3>
 
 ## 🚧 Área
