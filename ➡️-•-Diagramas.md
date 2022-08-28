@@ -1,7 +1,7 @@
 ## 📑 • Entidade de domínio simples
 
 <p align="center">
-<img width="70%" src="https://i.imgur.com/6x0sY40.png"/>
+<img width="90%" src="https://i.imgur.com/6x0sY40.png"/>
 </p>
 
 ## 🎬 • Casos de usos
