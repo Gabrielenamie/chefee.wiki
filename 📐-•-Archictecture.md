@@ -7,4 +7,7 @@
 </p>
 
 ## 📱 • FrontEnd (Mobile)
-_À definir_
+É utilizado o padrão **MVC** (Model, Views and Controllers).
+<p align="center">
+<img width="50%" align="center" src="http://micreiros.com/wp-content/uploads/mvc.png">
+</p>
