@@ -7,7 +7,7 @@
 </p>
 
 ## 📱 • FrontEnd (Mobile)
-É utilizado o padrão **MVVM** (Model, Views and VM).
+É utilizado o padrão **MVVM** (Model, Views and Veiw Model).
 <p align="center">
-<img width="50%" align="center" src="https://www.devmedia.com.br/entendendo-o-pattern-model-view-viewmodel-mvvm/18411">
+<img width="50%" align="center" src="https://akrick.files.wordpress.com/2013/03/mvvm.png">
 </p>
